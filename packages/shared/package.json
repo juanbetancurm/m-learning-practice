@@ -1,0 +1,14 @@
+{
+  "name": "@mostaza/shared",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Public types and safe value utilities shared by the learning applications",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "jest --runInBand",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  }
+}
