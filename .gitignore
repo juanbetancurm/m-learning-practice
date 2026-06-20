@@ -46,11 +46,6 @@ temp/
 apps/mobile/android/
 apps/mobile/ios/
 
-#Other
-LEARNING_APP_DEVELOPMENT_PLAN.md
-MOSTAZA_APP_ARCHITECTURE.md
-STEP_01_DEVELOPMENT_ENVIRONMENT.md
-STEP_02_REPOSITORY_AND_WORKSPACE.md
-TEACHING_GUIDE_SPECIFICATION.md
-offer.txt 
+# Private teaching guides, lessons, source analysis, and role description
+docs/learning/
        

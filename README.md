@@ -2,8 +2,8 @@
 
 A beginner-oriented implementation of a simplified stablecoin wallet.
 
-The project teaches the technologies requested in `offer.txt` while applying
-the architectural principles in `MOSTAZA_APP_ARCHITECTURE.md`.
+The project teaches a practical fintech-oriented TypeScript stack while
+applying explicit financial correctness and reliability principles.
 
 ## Learning stack
 
@@ -32,12 +32,12 @@ docs/              Supporting project documentation
 The application directories are introduced gradually by the teaching plan.
 They contain explanatory placeholders until their implementation step begins.
 
-## Reference documents
+## Learning material
 
-- `TEACHING_GUIDE_SPECIFICATION.md` defines how each lesson is delivered.
-- `LEARNING_APP_DEVELOPMENT_PLAN.md` tracks implementation progress.
-- `MOSTAZA_APP_ARCHITECTURE.md` describes the product and target architecture.
-- `offer.txt` describes the target role and technologies.
+Private teaching guides, lesson notes, source analysis, and role requirements
+are stored locally under `docs/learning/`. That directory is intentionally
+excluded from Git. Public project documentation belongs in tracked files under
+`docs/`.
 
 ## Safety boundary
 
@@ -46,4 +46,4 @@ documents, card credentials, investment funds, or mainnet blockchain keys.
 
 ## Current status
 
-Step 2 of the development plan is in progress: repository and workspace setup.
+Step 4 of the development plan is in progress: NestJS backend foundation.
